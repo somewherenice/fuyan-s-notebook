@@ -1,3 +1,7 @@
+- https://web.archive.org/web/20200805100730/https://openroadscommunity.com/ 查下线网站
+- https://academy.langchain.com/ ， https://reference.langchain.com/ langchain网站
+- https://skillhub.cn/，https://master-skill.org/,https://skillsmp.com/，https://www.skills.sh/，https://agentskills.io/home Skill社区
+- https://www.webpagetest.org/ ，PageSpeed Insights 网站性能测试 
 - https://owasp.org/Top10/2025/ 安全规范
 - https://www.iconfont.cn/collections/detail?cid=18309 矢量图标库
 - https://tabler.io/admin-template 前端ui库
